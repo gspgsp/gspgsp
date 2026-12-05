@@ -13,7 +13,7 @@
 别离方知相思苦，心田红豆根以生。<br/>
 <br/>
 <br/>
-<p>🛠️ 技术栈</p>
+<p>🛠️ 技术栈(tech stack)</p>
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white)
